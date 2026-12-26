@@ -260,8 +260,8 @@ h1 {
 .footer a:hover { color: var(--cyan); }
 
 /* Aparición al scrollear */
-.reveal { opacity: 0; transform: translateY(26px); transition: opacity .75s var(--ease), transform .75s var(--ease); transition-delay: var(--d, 0s); }
-.reveal.is-visible { opacity: 1; transform: none; }
+html.js .reveal { opacity: 0; transform: translateY(26px); transition: opacity .75s var(--ease), transform .75s var(--ease); transition-delay: var(--d, 0s); }
+html.js .reveal.is-visible { opacity: 1; transform: none; }
 
 @media (max-width: 960px) {
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -291,7 +291,7 @@ h1 {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
-  .reveal { opacity: 1; transform: none; }
+  html.js .reveal { opacity: 1; transform: none; }
   .card, .pack { transform: none !important; }
   .card-inner, .pack-inner { transform: none; }
   .hero-fallback { opacity: 1; }
