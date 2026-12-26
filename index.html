@@ -17,6 +17,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="preload" as="image" href="img/robot-oficina.webp">
+<link rel="preload" as="image" href="img/ia-automatizacion.webp">
+<link rel="preload" as="image" href="img/oficina-elegante.webp">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "OnlineStore", "name": "Recursos para Asistentes Virtuales", "description": "Planillas Excel, guías PDF y servicios a medida para asistentes virtuales y trabajo administrativo remoto.", "url": "https://mauro-saez.github.io/recursos/", "areaServed": "AR", "currenciesAccepted": "ARS", "paymentAccepted": "Mercado Pago", "email": "mauroalbertosaez@hotmail.com", "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Productos y servicios", "itemListElement": [{"@type": "Offer", "name": "Control de Gastos e Ingresos 2027", "price": "4900", "priceCurrency": "ARS", "url": "https://mauro-saez.github.io/recursos/"}, {"@type": "Offer", "name": "Seguimiento de Postulaciones Laborales", "price": "4900", "priceCurrency": "ARS", "url": "https://mauro-saez.github.io/recursos/"}, {"@type": "Offer", "name": "40 Prompts para Asistentes Virtuales", "price": "3900", "priceCurrency": "ARS", "url": "https://mauro-saez.github.io/recursos/"}, {"@type": "Offer", "name": "Calculadora de Precios para Freelancers", "price": "4900", "priceCurrency": "ARS", "url": "https://mauro-saez.github.io/recursos/"}, {"@type": "Offer", "name": "50 Respuestas de WhatsApp para Atención al Cliente", "price": "3900", "priceCurrency": "ARS", "url": "https://mauro-saez.github.io/recursos/"}, {"@type": "Offer", "name": "Kit de Onboarding de Cliente Nuevo", "price": "4900", "priceCurrency": "ARS", "url": "https://mauro-saez.github.io/recursos/"}, {"@type": "Offer", "name": "Plantilla Excel o automatización a medida", "priceSpecification": {"@type": "PriceSpecification", "priceCurrency": "ARS", "minPrice": "15000"}}]}}</script>
 <script type="importmap">{"imports": {"three": "https://unpkg.com/three@0.169.0/build/three.module.js"}}</script>
 <script src="app.js" defer></script>
@@ -43,6 +46,7 @@
 </header>
 
 <section class="hero" id="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
   <canvas id="hero-canvas" aria-hidden="true"></canvas>
   <div class="hero-fallback" aria-hidden="true"></div>
   <div class="hero-veil" aria-hidden="true"></div>
@@ -172,6 +176,26 @@
     </div>
   </section>
 
+  <section class="section gallery" id="galeria" aria-label="Tecnología y organización">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">En práctica</span>
+      </div>
+      <div class="gallery-grid reveal" style="--d:.08s">
+        <figure class="shot">
+          <img src="img/robot-oficina.webp" alt="Robot asistente trabajando en una oficina de noche" width="1024" height="576" loading="lazy">
+          <figcaption>Robot asistente trabajando en una oficina de noche</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="img/ia-automatizacion.webp" alt="Corredor de servidores futurista con luces cian y violeta" width="1216" height="704" loading="lazy">
+        </figure>
+        <figure class="shot">
+          <img src="img/oficina-elegante.webp" alt="Oficina ejecutiva de noche con ventanal y vista a la ciudad" width="1024" height="576" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
   <section class="section section-alt" id="servicios">
     <div class="wrap">
       <div class="serv reveal">
@@ -208,7 +232,7 @@
           </div>
         </div>
         <div class="cta">
-          <a class="btn btn-primary" href="mailto:mauroalbertosaez@hotmail.com?subject=Consulta%20por%20servicio%20a%20medida&body=Hola%2C%20necesito%3A%20(cont%C3%A1%20qu%C3%A9%20hac%C3%A9s%20hoy%20a%20mano%20y%20qu%C3%A9%20te%20gustar%C3%ADa%20automatizar)">Contar lo que necesito</a>
+          <a class="btn btn-primary" href="mailto:mauroalbertosaez@hotmail.com?subject=Consulta%20por%20servicio%20a%20medida&body=Hola%2C%20necesito%3A%20(cont%C3%A1%20qu%C3%A9%20hac%C3%A9s%20hoy%20a%20mano%20y%20qu%C3%A9%20te%20gustar%C3%ADa%20automatizar)">Contanos lo que necesitás</a>
           <span class="cta-note">Respondemos con presupuesto sin cargo (desde $15.000 ARS).</span>
         </div>
       </div>
@@ -244,5 +268,10 @@
     </div>
   </div>
 </footer>
+<script>
+  window.addEventListener('load', function () {
+    document.querySelectorAll('.shot img[loading="lazy"]').forEach(function (img) { img.loading = 'eager'; });
+  });
+</script>
 </body>
 </html>
