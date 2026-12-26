@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mauro-saez.github.io/recursos/sitemap.xml
