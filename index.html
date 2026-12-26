@@ -10,187 +10,237 @@
 <meta property="og:description" content="Planillas Excel, guías PDF y servicios a medida para asistentes virtuales. Pago con Mercado Pago.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mauro-saez.github.io/recursos/">
+<meta name="theme-color" content="#070d1c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "OnlineStore", "name": "Recursos para Asistentes Virtuales", "description": "Planillas Excel, guías PDF y servicios a medida para asistentes virtuales y trabajo administrativo remoto.", "url": "https://mauro-saez.github.io/recursos/", "areaServed": "AR", "currenciesAccepted": "ARS", "paymentAccepted": "Mercado Pago", "email": "mauroalbertosaez@hotmail.com", "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Productos y servicios", "itemListElement": [{"@type": "Offer", "name": "Control de Gastos e Ingresos 2027", "price": "4900", "priceCurrency": "ARS", "url": "https://mauro-saez.github.io/recursos/"}, {"@type": "Offer", "name": "Seguimiento de Postulaciones Laborales", "price": "4900", "priceCurrency": "ARS", "url": "https://mauro-saez.github.io/recursos/"}, {"@type": "Offer", "name": "40 Prompts para Asistentes Virtuales", "price": "3900", "priceCurrency": "ARS", "url": "https://mauro-saez.github.io/recursos/"}, {"@type": "Offer", "name": "Calculadora de Precios para Freelancers", "price": "4900", "priceCurrency": "ARS", "url": "https://mauro-saez.github.io/recursos/"}, {"@type": "Offer", "name": "50 Respuestas de WhatsApp para Atención al Cliente", "price": "3900", "priceCurrency": "ARS", "url": "https://mauro-saez.github.io/recursos/"}, {"@type": "Offer", "name": "Kit de Onboarding de Cliente Nuevo", "price": "4900", "priceCurrency": "ARS", "url": "https://mauro-saez.github.io/recursos/"}, {"@type": "Offer", "name": "Plantilla Excel o automatización a medida", "priceSpecification": {"@type": "PriceSpecification", "priceCurrency": "ARS", "minPrice": "15000"}}]}}</script>
-<style>
-:root { --navy:#1F3864; --ink:#17212f; --muted:#5b6778; --line:#dde3ee; --bg:#f5f7fb; }
-* { box-sizing:border-box; }
-body { margin:0; font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
-header { background:var(--navy); color:#fff; padding:44px 20px 40px; }
-.wrap { max-width:1040px; margin:0 auto; }
-header .kicker { letter-spacing:2px; font-size:12px; opacity:.8; text-transform:uppercase; }
-header h1 { margin:10px 0 12px; font-size:36px; line-height:1.12; }
-header p { margin:0; opacity:.92; max-width:700px; }
-main { padding:34px 20px 10px; }
-h2.sect { font-size:22px; margin:34px 0 14px; color:var(--navy); }
-.grid { display:grid; gap:20px; grid-template-columns:repeat(3,1fr); }
-@media (max-width:900px) { .grid { grid-template-columns:1fr; } header h1 { font-size:28px; } }
-.card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; display:flex; flex-direction:column; }
-.tag { display:inline-block; font-size:11px; letter-spacing:.6px; text-transform:uppercase; color:var(--navy); background:#e8edf7; border-radius:999px; padding:3px 10px; align-self:flex-start; }
-.card h3 { margin:12px 0 8px; font-size:19px; }
-.card p { margin:0 0 12px; color:var(--muted); font-size:14.5px; }
-.card ul { margin:0 0 18px; padding-left:18px; color:var(--ink); font-size:14px; }
-.card li { margin-bottom:5px; }
-.buyrow { margin-top:auto; display:flex; align-items:center; justify-content:space-between; gap:12px; }
-.price { font-size:22px; font-weight:700; color:var(--navy); }
-.price span { font-size:12px; font-weight:600; color:var(--muted); }
-.btn { display:inline-block; background:var(--navy); color:#fff; text-decoration:none; font-weight:600; padding:11px 20px; border-radius:10px; }
-.btn:hover { filter:brightness(1.1); }
-.pack { margin-top:24px; background:#fff; border:2px solid var(--navy); border-radius:14px; padding:24px; display:flex; gap:18px; align-items:center; justify-content:space-between; flex-wrap:wrap; }
-.pack h3 { margin:0 0 6px; font-size:20px; }
-.pack p { margin:0; color:var(--muted); font-size:14.5px; }
-.pack .price { font-size:26px; }
-.how { margin-top:26px; background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; }
-.how h3 { margin:0 0 10px; }
-.how ol { margin:0; padding-left:20px; color:var(--muted); }
-.how li { margin-bottom:6px; }
-.serv { margin-top:26px; background:#fff; border:1px solid var(--line); border-radius:14px; padding:24px; }
-.serv h3 { margin:0 0 6px; font-size:22px; color:var(--navy); }
-.serv p.lead { color:var(--muted); margin:0 0 16px; }
-.serv .cols { display:grid; gap:16px; grid-template-columns:repeat(3,1fr); }
-@media (max-width:900px) { .serv .cols { grid-template-columns:1fr; } }
-.serv .box { background:var(--bg); border:1px solid var(--line); border-radius:12px; padding:16px; }
-.serv .box h4 { margin:0 0 6px; font-size:15px; }
-.serv .box ul { margin:0; padding-left:18px; font-size:14px; color:var(--ink); }
-.serv .cta { margin-top:16px; display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
-.serv .cta a.mail { color:var(--navy); font-weight:600; }
-footer { padding:28px 20px 44px; color:var(--muted); font-size:13px; }
-footer a { color:var(--navy); }
-</style>
+<script type="importmap">{"imports": {"three": "https://unpkg.com/three@0.169.0/build/three.module.js"}}</script>
+<script src="app.js" defer></script>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <div class="kicker">Recursos para asistentes virtuales</div>
-    <h1>Herramientas listas para tu trabajo remoto</h1>
-    <p>Planillas Excel y guías en PDF hechas para asistentes virtuales y administración. Pagás con Mercado Pago en pesos y te llega el archivo por email. También hacemos <strong>plantillas y automatizaciones a medida</strong>.</p>
+<a class="skip" href="#productos">Saltar a los productos</a>
+
+<header class="site-header" id="top">
+  <div class="header-inner wrap">
+    <a class="logo" href="#top" aria-label="Recursos AV, inicio">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none"><path d="M16 3 28 10v12L16 29 4 22V10L16 3Z" stroke="currentColor" stroke-width="1.7"/><path d="M16 3v13m0 0 12-6M16 16 4 10m12 6v13" stroke="currentColor" stroke-width="1.2" opacity=".65"/></svg>
+      </span>
+      <span class="logo-text">Recursos <strong>AV</strong></span>
+    </a>
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="#productos">Productos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#como-funciona">Cómo funciona</a>
+    </nav>
+    <a class="nav-cta" href="#productos">Ver herramientas</a>
   </div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 </header>
-<main class="wrap">
-  <h2 class="sect">Productos listos para usar</h2>
-  <div class="grid">
-    
-      <article class="card">
-        <div class="tag">Planilla Excel</div>
-        <h3>Control de Gastos e Ingresos 2027</h3>
-        <p>Cargás cada gasto o ingreso una vez y la planilla te arma el resumen mensual, el balance y el ahorro acumulado. Incluye presupuesto por categoría, desplegables y hoja de instrucciones. 1.000 filas listas para cargar todo el año.</p>
-        <ul><li>Resumen de 12 meses automático (fórmulas SUMIFS)</li><li>Presupuesto vs. real por 17 categorías</li><li>Listas editables de categorías y medios de pago</li></ul>
-        <div class="buyrow">
-          <div class="price">$4.900 <span>ARS</span></div>
-          <a class="btn" href="https://www.mercadopago.com.ar/checkout/v1/redirect?pref_id=90193764-cb84792c-ac54-4ec4-af53-27e3876b70b0" target="_blank" rel="noopener">Comprar</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="tag">Planilla Excel</div>
-        <h3>Seguimiento de Postulaciones Laborales</h3>
-        <p>Para no perder el hilo cuando postulás a varias búsquedas: registrás cada postulación, actualizás el estado y la planilla te marca los seguimientos vencidos y calcula tu tasa de respuesta.</p>
-        <ul><li>Panel con tasa de respuesta, entrevistas y ofertas</li><li>Alertas visuales de seguimientos vencidos</li><li>500 filas + filtros y desplegables</li></ul>
-        <div class="buyrow">
-          <div class="price">$4.900 <span>ARS</span></div>
-          <a class="btn" href="https://www.mercadopago.com.ar/checkout/v1/redirect?pref_id=90193764-03b0cee8-e8aa-4bdf-b483-034613973a55" target="_blank" rel="noopener">Comprar</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="tag">PDF · 5 páginas</div>
-        <h3>40 Prompts para Asistentes Virtuales</h3>
-        <p>40 instrucciones listas para copiar y pegar en cualquier IA (ChatGPT, Gemini, Claude). Correos, agenda, Excel, atención al cliente y búsqueda laboral, en español rioplatense y con lugar para tus datos.</p>
-        <ul><li>5 secciones de trabajo real</li><li>Formato de tarjeta: título + prompt</li><li>Ejemplos de qué pedir en cada uno</li></ul>
-        <div class="buyrow">
-          <div class="price">$3.900 <span>ARS</span></div>
-          <a class="btn" href="https://www.mercadopago.com.ar/checkout/v1/redirect?pref_id=90193764-c7b98dc8-de0c-4ee9-9afb-192876767707" target="_blank" rel="noopener">Comprar</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="tag">Planilla Excel</div>
-        <h3>Calculadora de Precios para Freelancers</h3>
-        <p>Ponés cuánto querés ganar, tus costos fijos, tus horas y los impuestos: te da el precio hora mínimo y el recomendado. Incluye hoja para presupuestar un trabajo con urgencia, gastos de terceros, descuento, seña del 50% y saldo.</p>
-        <ul><li>Precio hora mínimo y recomendado automático</li><li>Presupuesto de trabajo en 2 clics</li><li>Recargo por urgencia y seña sugerida</li></ul>
-        <div class="buyrow">
-          <div class="price">$4.900 <span>ARS</span></div>
-          <a class="btn" href="https://www.mercadopago.com.ar/checkout/v1/redirect?pref_id=90193764-d789b5ae-9e57-4069-8f0b-257ecbe0ea40" target="_blank" rel="noopener">Comprar</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="tag">PDF · 5 páginas</div>
-        <h3>50 Respuestas de WhatsApp para Atención al Cliente</h3>
-        <p>50 mensajes cortos y cordiales listos para copiar, pegar y adaptar: primer contacto, turnos, precios, demoras, reclamos, posventa y cobros. En español rioplatense, con lugares para los datos del cliente.</p>
-        <ul><li>7 situaciones típicas de atención al cliente</li><li>Textos breves para responder rápido</li><li>Copiá y cambiá solo lo que está entre llaves</li></ul>
-        <div class="buyrow">
-          <div class="price">$3.900 <span>ARS</span></div>
-          <a class="btn" href="https://www.mercadopago.com.ar/checkout/v1/redirect?pref_id=90193764-ce16e577-51fd-43ab-b0a9-d9ddcbc69443" target="_blank" rel="noopener">Comprar</a>
-        </div>
-      </article>
-      <article class="card">
-        <div class="tag">PDF · 3 páginas</div>
-        <h3>Kit de Onboarding de Cliente Nuevo</h3>
-        <p>Lo que tenés que preguntar y acordar antes de arrancar con un cliente: mensaje de bienvenida, cuestionario inicial de 15 preguntas, checklist de accesos, agenda de reunión, acuerdos de comunicación y plantilla de reporte semanal.</p>
-        <ul><li>15 preguntas para entender el negocio</li><li>Checklist de accesos y seguridad</li><li>Plantilla de reporte semanal lista</li></ul>
-        <div class="buyrow">
-          <div class="price">$4.900 <span>ARS</span></div>
-          <a class="btn" href="https://www.mercadopago.com.ar/checkout/v1/redirect?pref_id=90193764-bace2644-c08d-4565-9478-ee8e3cdb89c2" target="_blank" rel="noopener">Comprar</a>
-        </div>
-      </article>
-  </div>
-  <div class="pack">
-    <div>
-      <h3>Pack completo: las 6 herramientas</h3>
-      <p>Las 3 planillas Excel + los 3 PDFs juntos, con descuento sobre la compra individual.</p>
-    </div>
-    <div class="buyrow">
-      <div class="price">$14.900 <span>ARS</span></div>
-      <a class="btn" href="https://www.mercadopago.com.ar/checkout/v1/redirect?pref_id=90193764-ba6a0587-57f3-4f00-b588-8febfa66e4f5" target="_blank" rel="noopener">Comprar pack</a>
-    </div>
-  </div>
-  <div class="serv" id="servicios">
-    <h3>Servicios a medida: plantillas y automatizaciones</h3>
-    <p class="lead">Si lo que necesitás no está acá, lo armamos. Nos contás qué hacés hoy a mano y te devolvemos la planilla o la automatización funcionando.</p>
-    <div class="cols">
-      <div class="box">
-        <h4>Plantillas Excel a medida</h4>
-        <ul>
-          <li>Control de stock e inventario</li>
-          <li>Cuentas corrientes de clientes</li>
-          <li>Liquidación de horas y honorarios</li>
-          <li>Seguimiento de proyectos o ventas</li>
-        </ul>
-      </div>
-      <div class="box">
-        <h4>Automatizaciones</h4>
-        <ul>
-          <li>Pasar datos de PDFs o mails a planillas</li>
-          <li>Recordatorios de turnos y cobros por WhatsApp o email</li>
-          <li>Carga de pedidos o formularios a tu planilla</li>
-          <li>Reportes automáticos semanales</li>
-        </ul>
-      </div>
-      <div class="box">
-        <h4>Documentos y presentaciones</h4>
-        <ul>
-          <li>Presupuestos y propuestas</li>
-          <li>Catálogos y listas de precios</li>
-          <li>Manuales de proceso internos</li>
-          <li>Plantillas de atención al cliente</li>
-        </ul>
+
+<section class="hero" id="hero">
+  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero-fallback" aria-hidden="true"></div>
+  <div class="hero-veil" aria-hidden="true"></div>
+  <div class="hero-content wrap">
+    <div class="hero-copy reveal is-visible">
+      <span class="eyebrow"><span class="dot"></span> Recursos para asistentes virtuales</span>
+      <h1>Herramientas listas para tu trabajo remoto</h1>
+      <p>Planillas Excel y guías en PDF hechas para asistentes virtuales y administración. Pagás con Mercado Pago en pesos y te llega el archivo por email. También hacemos <strong>plantillas y automatizaciones a medida</strong>.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#productos">Explorar herramientas <span aria-hidden="true">↓</span></a>
+        <a class="btn btn-ghost" href="#servicios">Servicios a medida</a>
       </div>
     </div>
-    <div class="cta">
-      <a class="btn" href="mailto:mauroalbertosaez@hotmail.com?subject=Consulta%20por%20servicio%20a%20medida&body=Hola%2C%20necesito%3A%20(cont%C3%A1%20qu%C3%A9%20hac%C3%A9s%20hoy%20a%20mano%20y%20qu%C3%A9%20te%20gustar%C3%ADa%20automatizar)">Contar lo que necesito</a>
-      <span>Respondemos con presupuesto sin cargo (desde $15.000 ARS).</span>
+    <div class="hero-foot reveal is-visible" style="--d:.2s">
+      <div class="hero-pills">
+        <span>Planillas Excel</span>
+        <span>Guías en PDF</span>
+        <span>Entrega por email</span>
+      </div>
+      <a class="scroll-hint" href="#productos" aria-label="Desplazarse a productos"><span></span></a>
     </div>
   </div>
-  <div class="how">
-    <h3>Cómo funciona la compra</h3>
-    <ol>
-      <li>Hacé clic en <strong>Comprar</strong> y pagá con Mercado Pago (tarjeta, débito o transferencia).</li>
-      <li>El pago se acredita al instante.</li>
-      <li>Recibís el archivo en el email que usaste en el pago (en minutos u horas; máximo 24 h).</li>
-      <li>Si no llega, escribinos a <a href="mailto:mauroalbertosaez@hotmail.com">mauroalbertosaez@hotmail.com</a> con el número de pago.</li>
-    </ol>
-    <p style="margin-top:10px;color:var(--muted);font-size:14px">¿Querés solo las 3 primeras herramientas? <a href="https://www.mercadopago.com.ar/checkout/v1/redirect?pref_id=90193764-a7df7221-1eed-4021-bc3e-fd3a907695b5" target="_blank" rel="noopener">Pack inicial de 3 a $9.900 ARS</a>.</p>
-  </div>
+</section>
+
+<main>
+  <section class="section" id="productos">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">01 · Catálogo</span>
+        <h2 class="sect">Productos listos para usar</h2>
+        <p class="section-sub">Seis herramientas digitales para organizar tu trabajo, tus precios y tu atención al cliente.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card reveal" style="--d:.04s" data-tilt>
+          <div class="card-inner">
+            <div class="card-top"><span class="tag">Planilla Excel</span><span class="card-num">01</span></div>
+            <h3>Control de Gastos e Ingresos 2027</h3>
+            <p>Cargás cada gasto o ingreso una vez y la planilla te arma el resumen mensual, el balance y el ahorro acumulado. Incluye presupuesto por categoría, desplegables y hoja de instrucciones. 1.000 filas listas para cargar todo el año.</p>
+            <ul><li>Resumen de 12 meses automático (fórmulas SUMIFS)</li><li>Presupuesto vs. real por 17 categorías</li><li>Listas editables de categorías y medios de pago</li></ul>
+            <div class="buyrow">
+              <div class="price">$4.900 <span>ARS</span></div>
+              <a class="btn btn-primary" href="https://www.mercadopago.com.ar/checkout/v1/redirect?pref_id=90193764-cb84792c-ac54-4ec4-af53-27e3876b70b0" target="_blank" rel="noopener">Comprar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" style="--d:.10s" data-tilt>
+          <div class="card-inner">
+            <div class="card-top"><span class="tag">Planilla Excel</span><span class="card-num">02</span></div>
+            <h3>Seguimiento de Postulaciones Laborales</h3>
+            <p>Para no perder el hilo cuando postulás a varias búsquedas: registrás cada postulación, actualizás el estado y la planilla te marca los seguimientos vencidos y calcula tu tasa de respuesta.</p>
+            <ul><li>Panel con tasa de respuesta, entrevistas y ofertas</li><li>Alertas visuales de seguimientos vencidos</li><li>500 filas + filtros y desplegables</li></ul>
+            <div class="buyrow">
+              <div class="price">$4.900 <span>ARS</span></div>
+              <a class="btn btn-primary" href="https://www.mercadopago.com.ar/checkout/v1/redirect?pref_id=90193764-03b0cee8-e8aa-4bdf-b483-034613973a55" target="_blank" rel="noopener">Comprar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" style="--d:.16s" data-tilt>
+          <div class="card-inner">
+            <div class="card-top"><span class="tag">PDF · 5 páginas</span><span class="card-num">03</span></div>
+            <h3>40 Prompts para Asistentes Virtuales</h3>
+            <p>40 instrucciones listas para copiar y pegar en cualquier IA (ChatGPT, Gemini, Claude). Correos, agenda, Excel, atención al cliente y búsqueda laboral, en español rioplatense y con lugar para tus datos.</p>
+            <ul><li>5 secciones de trabajo real</li><li>Formato de tarjeta: título + prompt</li><li>Ejemplos de qué pedir en cada uno</li></ul>
+            <div class="buyrow">
+              <div class="price">$3.900 <span>ARS</span></div>
+              <a class="btn btn-primary" href="https://www.mercadopago.com.ar/checkout/v1/redirect?pref_id=90193764-c7b98dc8-de0c-4ee9-9afb-192876767707" target="_blank" rel="noopener">Comprar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" style="--d:.04s" data-tilt>
+          <div class="card-inner">
+            <div class="card-top"><span class="tag">Planilla Excel</span><span class="card-num">04</span></div>
+            <h3>Calculadora de Precios para Freelancers</h3>
+            <p>Ponés cuánto querés ganar, tus costos fijos, tus horas y los impuestos: te da el precio hora mínimo y el recomendado. Incluye hoja para presupuestar un trabajo con urgencia, gastos de terceros, descuento, seña del 50% y saldo.</p>
+            <ul><li>Precio hora mínimo y recomendado automático</li><li>Presupuesto de trabajo en 2 clics</li><li>Recargo por urgencia y seña sugerida</li></ul>
+            <div class="buyrow">
+              <div class="price">$4.900 <span>ARS</span></div>
+              <a class="btn btn-primary" href="https://www.mercadopago.com.ar/checkout/v1/redirect?pref_id=90193764-d789b5ae-9e57-4069-8f0b-257ecbe0ea40" target="_blank" rel="noopener">Comprar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" style="--d:.10s" data-tilt>
+          <div class="card-inner">
+            <div class="card-top"><span class="tag">PDF · 5 páginas</span><span class="card-num">05</span></div>
+            <h3>50 Respuestas de WhatsApp para Atención al Cliente</h3>
+            <p>50 mensajes cortos y cordiales listos para copiar, pegar y adaptar: primer contacto, turnos, precios, demoras, reclamos, posventa y cobros. En español rioplatense, con lugares para los datos del cliente.</p>
+            <ul><li>7 situaciones típicas de atención al cliente</li><li>Textos breves para responder rápido</li><li>Copiá y cambiá solo lo que está entre llaves</li></ul>
+            <div class="buyrow">
+              <div class="price">$3.900 <span>ARS</span></div>
+              <a class="btn btn-primary" href="https://www.mercadopago.com.ar/checkout/v1/redirect?pref_id=90193764-ce16e577-51fd-43ab-b0a9-d9ddcbc69443" target="_blank" rel="noopener">Comprar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" style="--d:.16s" data-tilt>
+          <div class="card-inner">
+            <div class="card-top"><span class="tag">PDF · 3 páginas</span><span class="card-num">06</span></div>
+            <h3>Kit de Onboarding de Cliente Nuevo</h3>
+            <p>Lo que tenés que preguntar y acordar antes de arrancar con un cliente: mensaje de bienvenida, cuestionario inicial de 15 preguntas, checklist de accesos, agenda de reunión, acuerdos de comunicación y plantilla de reporte semanal.</p>
+            <ul><li>15 preguntas para entender el negocio</li><li>Checklist de accesos y seguridad</li><li>Plantilla de reporte semanal lista</li></ul>
+            <div class="buyrow">
+              <div class="price">$4.900 <span>ARS</span></div>
+              <a class="btn btn-primary" href="https://www.mercadopago.com.ar/checkout/v1/redirect?pref_id=90193764-bace2644-c08d-4565-9478-ee8e3cdb89c2" target="_blank" rel="noopener">Comprar</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="pack reveal" data-tilt>
+        <div class="pack-inner">
+          <div class="pack-copy">
+            <span class="tag tag-featured">Mejor valor</span>
+            <h3>Pack completo: las 6 herramientas</h3>
+            <p>Las 3 planillas Excel + los 3 PDFs juntos, con descuento sobre la compra individual.</p>
+          </div>
+          <div class="buyrow">
+            <div class="price">$14.900 <span>ARS</span></div>
+            <a class="btn btn-primary" href="https://www.mercadopago.com.ar/checkout/v1/redirect?pref_id=90193764-ba6a0587-57f3-4f00-b588-8febfa66e4f5" target="_blank" rel="noopener">Comprar pack</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="servicios">
+    <div class="wrap">
+      <div class="serv reveal">
+        <span class="kicker">02 · A medida</span>
+        <h3 class="sect">Servicios a medida: plantillas y automatizaciones</h3>
+        <p class="lead">Si lo que necesitás no está acá, lo armamos. Nos contás qué hacés hoy a mano y te devolvemos la planilla o la automatización funcionando.</p>
+        <div class="cols">
+          <div class="box reveal" style="--d:.05s">
+            <h4>Plantillas Excel a medida</h4>
+            <ul>
+              <li>Control de stock e inventario</li>
+              <li>Cuentas corrientes de clientes</li>
+              <li>Liquidación de horas y honorarios</li>
+              <li>Seguimiento de proyectos o ventas</li>
+            </ul>
+          </div>
+          <div class="box reveal" style="--d:.12s">
+            <h4>Automatizaciones</h4>
+            <ul>
+              <li>Pasar datos de PDFs o mails a planillas</li>
+              <li>Recordatorios de turnos y cobros por WhatsApp o email</li>
+              <li>Carga de pedidos o formularios a tu planilla</li>
+              <li>Reportes automáticos semanales</li>
+            </ul>
+          </div>
+          <div class="box reveal" style="--d:.19s">
+            <h4>Documentos y presentaciones</h4>
+            <ul>
+              <li>Presupuestos y propuestas</li>
+              <li>Catálogos y listas de precios</li>
+              <li>Manuales de proceso internos</li>
+              <li>Plantillas de atención al cliente</li>
+            </ul>
+          </div>
+        </div>
+        <div class="cta">
+          <a class="btn btn-primary" href="mailto:mauroalbertosaez@hotmail.com?subject=Consulta%20por%20servicio%20a%20medida&body=Hola%2C%20necesito%3A%20(cont%C3%A1%20qu%C3%A9%20hac%C3%A9s%20hoy%20a%20mano%20y%20qu%C3%A9%20te%20gustar%C3%ADa%20automatizar)">Contar lo que necesito</a>
+          <span class="cta-note">Respondemos con presupuesto sin cargo (desde $15.000 ARS).</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="como-funciona">
+    <div class="wrap">
+      <div class="how reveal">
+        <span class="kicker">03 · Compra simple</span>
+        <h3 class="sect">Cómo funciona la compra</h3>
+        <ol class="steps">
+          <li><span class="step-n">1</span><div>Hacé clic en <strong>Comprar</strong> y pagá con Mercado Pago (tarjeta, débito o transferencia).</div></li>
+          <li><span class="step-n">2</span><div>El pago se acredita al instante.</div></li>
+          <li><span class="step-n">3</span><div>Recibís el archivo en el email que usaste en el pago (en minutos u horas; máximo 24 h).</div></li>
+          <li><span class="step-n">4</span><div>Si no llega, escribinos a <a href="mailto:mauroalbertosaez@hotmail.com">mauroalbertosaez@hotmail.com</a> con el número de pago.</div></li>
+        </ol>
+        <p class="mini-pack">¿Querés solo las 3 primeras herramientas? <a href="https://www.mercadopago.com.ar/checkout/v1/redirect?pref_id=90193764-a7df7221-1eed-4021-bc3e-fd3a907695b5" target="_blank" rel="noopener">Pack inicial de 3 a $9.900 ARS</a>.</p>
+      </div>
+    </div>
+  </section>
 </main>
-<footer class="wrap">
-  Productos digitales. Uso personal y profesional. Hecho en Argentina.
-  · <a href="gracias.html">Página de agradecimiento</a>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div>
+      <span class="logo-text">Recursos <strong>AV</strong></span>
+      <p>Productos digitales. Uso personal y profesional. Hecho en Argentina.</p>
+    </div>
+    <div class="footer-links">
+      <a href="mailto:mauroalbertosaez@hotmail.com">mauroalbertosaez@hotmail.com</a>
+      <a href="gracias.html">Página de agradecimiento</a>
+    </div>
+  </div>
 </footer>
 </body>
 </html>
