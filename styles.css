@@ -249,6 +249,28 @@ h1 {
 .cta { margin-top: 28px; display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
 .cta-note { color: var(--muted); font-size: 14px; }
 
+/* Paquetes de servicios con precio cerrado */
+.pkg-grid { display: grid; gap: 18px; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-bottom: 30px; }
+.pkg {
+  display: flex; flex-direction: column; height: 100%;
+  background: rgba(8, 16, 35, .72); border: 1px solid var(--line); border-radius: 16px;
+  padding: 22px 20px; transition: border-color .3s, transform .3s var(--ease);
+}
+.pkg:hover { border-color: var(--line-strong); transform: translateY(-4px); }
+.pkg-featured { background: linear-gradient(150deg, rgba(30, 52, 104, .85), rgba(42, 32, 92, .8)); border-color: var(--line-strong); }
+.pkg-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.pkg-time { font-size: 11px; color: var(--dim); font-weight: 600; }
+.pkg h4 { margin: 14px 0 8px; font-size: 18px; line-height: 1.25; letter-spacing: -.015em; color: #fff; }
+.pkg p { margin: 0 0 14px; color: var(--muted); font-size: 13.5px; line-height: 1.55; }
+.pkg ul { margin: 0 0 18px; padding: 0; list-style: none; font-size: 13px; color: #d6e2f8; }
+.pkg li { position: relative; padding-left: 18px; margin-bottom: 7px; }
+.pkg li::before { content: ""; position: absolute; left: 0; top: 8px; width: 7px; height: 7px; border-radius: 50%; background: linear-gradient(135deg, var(--blue), var(--cyan)); }
+.pkg-foot { margin-top: auto; display: flex; flex-direction: column; gap: 12px; padding-top: 14px; border-top: 1px solid var(--line); }
+.pkg-price { font-size: 26px; font-weight: 800; letter-spacing: -.03em; color: #fff; font-variant-numeric: tabular-nums; }
+.pkg-price span { font-size: 11px; font-weight: 600; color: var(--dim); letter-spacing: .06em; }
+.pkg .btn { width: 100%; text-align: center; }
+.serv-subtitle { margin: 4px 0 14px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
+
 /* Cómo funciona */
 .how {
   background: var(--surface); border: 1px solid var(--line); border-radius: 24px;
@@ -294,6 +316,7 @@ html.js .reveal.is-visible { opacity: 1; transform: none; }
 
 @media (max-width: 960px) {
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pkg-grid { grid-template-columns: 1fr; }
   .cols { grid-template-columns: 1fr; }
   .nav { gap: 18px; }
 }
